@@ -5,3 +5,19 @@ OR
 ***
 **A secure and isolated partition of Oracle Cloud Infrastructure in which an organization creates, organizes, and administers its cloud resources.**
 
+## Analogy → OCI
+
+Real world | OCI
+-- | --
+Building | Oracle Cloud
+Company apartment | Tenancy
+Rooms | Compartments
+People | Users
+Teams | Groups
+Door permissions | IAM Policies
+Electricity capacity | Service Limits
+Furniture | Cloud Resources
+Address/ID | OCID
+
+
+
