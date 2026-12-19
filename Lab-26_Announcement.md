@@ -86,6 +86,22 @@ Resolved | The issue has been resolved
 <img width="1063" height="565" alt="image" src="https://github.com/user-attachments/assets/d91f2d2a-5e8e-419d-810f-971a6507fc98" />
 
 
+**Different types of Announcements**
+
+Announcement type | Simple meaning | What should do
+-- | -- | --
+Required Action | must perform a specific action | Take the action before the deadline, if specified
+Emergency Change | An urgent, unplanned change | Review immediately and prepare
+Emergency Maintenance Extended | Emergency maintenance is taking longer | Review the new maintenance period
+Emergency Maintenance Rescheduled | Emergency maintenance moved to a new time | Check the new schedule
+Recommended Action | Oracle advises to do something | Evaluate and plan the recommended action
+Planned Change | A scheduled change | Prepare for the scheduled change
+Planned Change Extended | Scheduled work is taking longer | Check the revised end time
+Planned Change Rescheduled | Planned work moved to a new time | Check the new date/time
+Event Notification | Information about an operational event | Read and understand the event
+
+
+
 
 
 
